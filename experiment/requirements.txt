@@ -1,0 +1,6 @@
+-r ../analysis/requirements.txt
+opencv-python==4.13.0.92
+ultralytics==8.4.50
+PyYAML==6.0.3
+torch==2.10.0
+torchvision==0.25.0

@@ -1,0 +1,10 @@
+path: .
+train: images/train
+val: images/val
+test: images/test
+nc: 4
+names:
+  0: foreign
+  1: block
+  2: hole
+  3: crack

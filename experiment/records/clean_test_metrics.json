@@ -1,0 +1,77 @@
+{
+  "condition": {
+    "alpha": 1.0,
+    "blur_px": 0,
+    "condition_id": "a100_b00"
+  },
+  "weights": "..\\baseline_model\\last.pt",
+  "confidence_threshold": 0.25,
+  "iou_matching_threshold": 0.5,
+  "thresholds_tuned_on_test": false,
+  "strategy": "class-aware one-to-one greedy matching by IoU (descending)",
+  "num_test_images": 222,
+  "num_gt_instances": 448,
+  "overall": {
+    "TP": 280,
+    "FN": 168,
+    "FP": 93,
+    "Recall": 0.625,
+    "Precision": 0.75067,
+    "F1": 0.682095
+  },
+  "primary_classes": {
+    "classes": [
+      "foreign",
+      "hole",
+      "crack"
+    ],
+    "TP": 129,
+    "FN": 130,
+    "FP": 48,
+    "Recall": 0.498069,
+    "Precision": 0.728814,
+    "F1": 0.591743
+  },
+  "per_class": {
+    "foreign": {
+      "num_gt": 84,
+      "TP": 45,
+      "FN": 39,
+      "FP": 21,
+      "Recall": 0.535714,
+      "Precision": 0.681818,
+      "F1": 0.6,
+      "modeling_include": true
+    },
+    "block": {
+      "num_gt": 189,
+      "TP": 151,
+      "FN": 38,
+      "FP": 45,
+      "Recall": 0.798942,
+      "Precision": 0.770408,
+      "F1": 0.784416,
+      "modeling_include": false
+    },
+    "hole": {
+      "num_gt": 44,
+      "TP": 13,
+      "FN": 31,
+      "FP": 0,
+      "Recall": 0.295455,
+      "Precision": 1.0,
+      "F1": 0.45614,
+      "modeling_include": true
+    },
+    "crack": {
+      "num_gt": 131,
+      "TP": 71,
+      "FN": 60,
+      "FP": 27,
+      "Recall": 0.541985,
+      "Precision": 0.72449,
+      "F1": 0.620087,
+      "modeling_include": true
+    }
+  }
+}

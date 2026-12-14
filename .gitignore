@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+.DS_Store
+.idea/
+.vscode/
+assets/
+dataset/
+weights/
+work/
+*.pt
+*.zip
+*.log
+analysis/qa/
+analysis/figures/
+runs/

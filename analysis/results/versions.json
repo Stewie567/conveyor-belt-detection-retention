@@ -1,0 +1,10 @@
+{
+  "python": "3.10.20 | packaged by Anaconda, Inc. | (main, Mar 11 2026, 17:42:35) [MSC v.1942 64 bit (AMD64)]",
+  "pandas": "2.3.3",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "scikit-learn": "1.7.2",
+  "statsmodels": "0.15.0",
+  "matplotlib": "3.10.9",
+  "Pillow": "12.2.0"
+}

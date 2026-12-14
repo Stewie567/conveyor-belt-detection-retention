@@ -1,0 +1,10 @@
+{
+  "numerical_max_logq_error": 4.440892098500626e-15,
+  "direct_max_speed_error_normalized": 1.2382168623759073e-08,
+  "grid_max_gap_normalized": 1.0132435217607982e-05,
+  "pred_max_diff": 6.661338147750939e-16,
+  "cluster_replay_diff": 4.1744385725905886e-14,
+  "nested_fits": 36,
+  "n_scenario_policies": 176,
+  "n_designs": 31984
+}

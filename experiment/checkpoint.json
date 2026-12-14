@@ -1,0 +1,6 @@
+{
+  "original_sha256": "52151737ce58054a47f7dd19e8513f567a6700fd9df449a9f3b3a2a3a39aa133",
+  "release_sha256": "53ac3ca5034bb939ea250b74cd6817dff6b5a3b027c91d9d03fbc51ba31fd126",
+  "pretrained_sha256": "58e1ddbb42040d20fb9e1251bb7a50ac56859845ced8a58504e20645bc71aac1",
+  "change": "Four path strings in checkpoint metadata are relative. All tensor storage bytes are identical."
+}

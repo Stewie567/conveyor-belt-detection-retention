@@ -1,0 +1,4 @@
+split,images,scenes,objects
+test,222,7,448
+train,1489,2,4988
+val,541,2,1084

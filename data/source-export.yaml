@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['0', '1', '2', '3']
+
+roboflow:
+  workspace: zdzdzdfive
+  project: dataset-all-qtfpq
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/zdzdzdfive/dataset-all-qtfpq/dataset/1
